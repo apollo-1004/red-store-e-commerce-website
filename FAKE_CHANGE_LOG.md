@@ -4,3 +4,4 @@
 2017-02-04 08:11:27 +0000 - Fixed issue with infinite scroll
 2017-02-04 08:48:21 +0000 - Fixed broken links in documentation
 2017-02-04 16:58:23 +0000 - Updated error messages for clarity
+2017-02-05 11:08:46 +0000 - Fixed security vulnerability
