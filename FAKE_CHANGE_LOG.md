@@ -7,3 +7,4 @@
 2017-02-05 11:08:46 +0000 - Fixed security vulnerability
 2017-02-05 13:03:17 +0000 - Implemented role-based access control
 2017-02-05 15:22:38 +0000 - Implemented search functionality
+2017-02-06 11:45:01 +0000 - Added support for Docker deployment
