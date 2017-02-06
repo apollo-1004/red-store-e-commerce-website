@@ -9,3 +9,4 @@
 2017-02-05 15:22:38 +0000 - Implemented search functionality
 2017-02-06 11:45:01 +0000 - Added support for Docker deployment
 2017-02-06 09:39:22 +0000 - Fixed issue with database connection pooling
+2017-02-06 12:46:19 +0000 - Fixed issue with file downloads
