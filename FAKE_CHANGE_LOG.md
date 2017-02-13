@@ -12,3 +12,4 @@
 2017-02-06 12:46:19 +0000 - Fixed issue with file downloads
 2017-02-09 17:03:26 +0000 - Refactored database queries
 2017-02-12 20:18:56 +0000 - Added unit tests for authentication module
+2017-02-13 19:46:20 +0000 - Implemented feature toggle functionality
