@@ -15,3 +15,4 @@
 2017-02-13 19:46:20 +0000 - Implemented feature toggle functionality
 2017-02-13 09:11:01 +0000 - Implemented two-factor authentication
 2017-02-14 15:48:50 +0000 - Fixed broken links in documentation
+2017-02-16 12:24:30 +0000 - Added support for Docker deployment
