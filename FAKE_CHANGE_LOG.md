@@ -16,3 +16,4 @@
 2017-02-13 09:11:01 +0000 - Implemented two-factor authentication
 2017-02-14 15:48:50 +0000 - Fixed broken links in documentation
 2017-02-16 12:24:30 +0000 - Added support for Docker deployment
+2017-02-16 10:54:19 +0000 - Updated error messages for clarity
