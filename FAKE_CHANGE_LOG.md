@@ -19,3 +19,4 @@
 2017-02-16 10:54:19 +0000 - Updated error messages for clarity
 2017-02-19 13:02:57 +0000 - Updated documentation with examples
 2017-02-19 14:58:14 +0000 - Added support for webhooks
+2017-02-21 19:54:32 +0000 - Added support for error reporting
