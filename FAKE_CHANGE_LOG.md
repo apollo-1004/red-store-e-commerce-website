@@ -20,3 +20,4 @@
 2017-02-19 13:02:57 +0000 - Updated documentation with examples
 2017-02-19 14:58:14 +0000 - Added support for webhooks
 2017-02-21 19:54:32 +0000 - Added support for error reporting
+2017-02-22 12:40:13 +0000 - Added support for error reporting
