@@ -22,3 +22,4 @@
 2017-02-21 19:54:32 +0000 - Added support for error reporting
 2017-02-22 12:40:13 +0000 - Added support for error reporting
 2017-02-22 20:09:55 +0000 - Implemented email verification for user registration
+2017-02-23 13:08:27 +0000 - Refactored code to adhere to PEP 8 guidelines
