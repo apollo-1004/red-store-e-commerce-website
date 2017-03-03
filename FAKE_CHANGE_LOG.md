@@ -25,3 +25,4 @@
 2017-02-23 13:08:27 +0000 - Refactored code to adhere to PEP 8 guidelines
 2017-02-28 10:06:01 +0000 - Fixed issue with infinite loop in algorithm
 2017-03-03 08:48:50 +0000 - Fixed issue with data validation
+2017-03-03 12:34:00 +0000 - Updated configuration settings
