@@ -28,3 +28,4 @@
 2017-03-03 12:34:00 +0000 - Updated configuration settings
 2017-03-03 19:00:58 +0000 - Refactored error handling logic
 2017-03-03 16:39:50 +0000 - Updated third-party libraries
+2017-03-04 19:23:30 +0000 - Added support for web sockets
