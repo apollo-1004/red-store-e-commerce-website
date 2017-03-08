@@ -30,3 +30,4 @@
 2017-03-03 16:39:50 +0000 - Updated third-party libraries
 2017-03-04 19:23:30 +0000 - Added support for web sockets
 2017-03-08 12:33:38 +0000 - Refactored JavaScript code for better modularity
+2017-03-08 16:59:36 +0000 - Updated error messages for clarity
