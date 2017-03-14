@@ -32,3 +32,4 @@
 2017-03-08 12:33:38 +0000 - Refactored JavaScript code for better modularity
 2017-03-08 16:59:36 +0000 - Updated error messages for clarity
 2017-03-14 12:19:45 +0000 - Refactored database queries
+2017-03-14 17:00:37 +0000 - Implemented RESTful API endpoints
