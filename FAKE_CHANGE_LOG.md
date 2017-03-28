@@ -36,3 +36,4 @@
 2017-03-14 17:01:41 +0000 - Added support for web sockets
 2017-03-24 11:32:12 +0000 - Fixed XSS vulnerability
 2017-03-24 18:46:29 +0000 - Resolved compatibility issues with Python 3.9
+2017-03-28 17:39:10 +0000 - Documented API endpoints
