@@ -39,3 +39,4 @@
 2017-03-28 17:39:10 +0000 - Documented API endpoints
 2017-03-28 11:44:33 +0000 - Added support for web sockets
 2017-03-28 15:26:47 +0000 - Added support for dark mode
+2017-03-28 14:00:24 +0000 - Updated error messages for clarity
