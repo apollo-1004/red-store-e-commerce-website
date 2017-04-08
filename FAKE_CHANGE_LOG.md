@@ -42,3 +42,4 @@
 2017-03-28 14:00:24 +0000 - Updated error messages for clarity
 2017-04-03 16:50:19 +0000 - Fixed XSS vulnerability
 2017-04-05 12:24:49 +0000 - Added support for webhooks
+2017-04-08 13:41:44 +0000 - Fixed issue with CSRF protection
