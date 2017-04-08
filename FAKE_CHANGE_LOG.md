@@ -43,3 +43,4 @@
 2017-04-03 16:50:19 +0000 - Fixed XSS vulnerability
 2017-04-05 12:24:49 +0000 - Added support for webhooks
 2017-04-08 13:41:44 +0000 - Fixed issue with CSRF protection
+2017-04-08 19:45:08 +0000 - Refactored code to adhere to PEP 8 guidelines
