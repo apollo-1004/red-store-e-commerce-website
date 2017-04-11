@@ -45,3 +45,4 @@
 2017-04-08 13:41:44 +0000 - Fixed issue with CSRF protection
 2017-04-08 19:45:08 +0000 - Refactored code to adhere to PEP 8 guidelines
 2017-04-09 13:13:30 +0000 - Fixed issue with file permissions
+2017-04-11 12:57:21 +0000 - Added support for internationalization
