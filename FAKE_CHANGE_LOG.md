@@ -47,3 +47,4 @@
 2017-04-09 13:13:30 +0000 - Fixed issue with file permissions
 2017-04-11 12:57:21 +0000 - Added support for internationalization
 2017-04-11 17:56:11 +0000 - Fixed issue with file downloads
+2017-04-11 17:42:22 +0000 - Implemented two-factor authentication
